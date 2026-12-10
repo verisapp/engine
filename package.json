@@ -1,0 +1,16 @@
+{
+  "name": "veris-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Veris engine: deterministic report-card calculations for AI trading agents.",
+  "type": "module",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "report": "node src/cli.ts",
+    "sample": "node scripts/make-sample.ts"
+  },
+  "license": "MIT"
+}
