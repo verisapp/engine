@@ -1,5 +1,7 @@
 # Veris engine
 
+> **This is the first Veris release, from when it was a report card for trading agents.** The calculations still run as described here. Veris today is the trust layer for private AI agents that handle money: see [verisproof.org](https://verisproof.org) and the [developer guide](https://verisproof.org/docs).
+
 The calculations behind every Veris report card. It takes an AI trading agent's trade log, the risk rules the agent was meant to follow, and hourly prices, and returns a deterministic result: the same inputs and engine version always give the same numbers.
 
 The Veris app runs an unchanged copy of this code. The source of truth lives in [verisapp/platform](https://github.com/verisapp/platform) (`src/`); this repo is published on its own so the calculations are easy to read and check.
